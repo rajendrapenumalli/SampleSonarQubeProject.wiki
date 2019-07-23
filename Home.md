@@ -5,6 +5,9 @@ Welcome to the SampleSonarQubeProject wiki!
 *  Gradle
 *  docker 
 
+##### References:
+https://github.com/rajendrapenumalli/SonarQubeNotes/wiki/Gradle_Intsallation_procedure
+
 ***
 
 
