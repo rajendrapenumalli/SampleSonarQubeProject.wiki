@@ -15,6 +15,7 @@ Welcome to the SampleSonarQubeProject wiki!
 # SamppleSonarQubeProject
 
 *  Start SonarQube Instance on remote|local|Container
+docker run -d --name sonarqube -p 9000:9000  sonarqube:6.7.6-community
 
 *  Clone Project Locally using:     git clone https://github.com/rajendrapenumalli/SampleSonarQubeProject.git
 
