@@ -6,8 +6,9 @@ Welcome to the SampleSonarQubeProject wiki!
 *  docker 
 
 ##### References:
-https://github.com/rajendrapenumalli/SonarQubeNotes/wiki/Gradle_Intsallation_procedure
-
+1. ###### Gradle Installation Procedure: https://github.com/rajendrapenumalli/SonarQubeNotes/wiki/Gradle_Intsallation_procedure
+2. ######  Git Client Installation Procedure: https://git-scm.com/download/linux
+3. ######  Docker Intsallation Procedure: https://phoenixnap.com/kb/how-to-install-docker-on-ubuntu-18-04
 ***
 
 
