@@ -29,6 +29,16 @@ Welcome to the SampleSonarQubeProject wiki!
 
 #### If Sonarqube Server Running On remore (example: http://192.168.20.111:9000 )
 
-* Run Gradle Command        gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 --stacktrace
+* Run Gradle Command  :
+gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_<branch> --info
+      
+Samples:
+* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_1.0 --info
 
-* Run Gradle Command:        gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 --stacktrace
+* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_2.0 --info
+
+* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_3.0 --info
+
+* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_4.0 --info
+
+* Run Gradle Command:        gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 --info
