@@ -2,7 +2,7 @@ Welcome to the SampleSonarQubeProject wiki!
 # Prerequisites
 *  Git Client
 *  JDK 1.8
-*  Gradle
+*  Gradle 5.5.1
 *  docker 
 
 ##### References:
