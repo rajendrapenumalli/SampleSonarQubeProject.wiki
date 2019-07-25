@@ -14,31 +14,28 @@ Welcome to the SampleSonarQubeProject wiki!
 
 # SamppleSonarQubeProject
 
-*  Start SonarQube Instance on remote|local|Container
-*  docker run -d --name sonarqube -p 9000:9000  sonarqube:6.7.6-community
+*  Start SonarQube Instance on remote|local|container
 
-*  Clone Project Locally using:     git clone https://github.com/rajendrapenumalli/SampleSonarQubeProject.git
+* To Pull and Run Sonarqube Docker Container:  **docker run -d --name sonarqube -p 9000:9000  sonarqube:6.7.6-community**
+
+*  Clone SampleSonarQubeProject locally using :     **git clone https://github.com/rajendrapenumalli/SampleSonarQubeProject.git**
 
 *  cd SampleSonarQubeProject directory
 
+*  To list all branches run cmd : **git branch -a**
 
+*  To switch to branch 1.0 : **git checkout 1.0**
+   
+    * **_gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 -Dsonar.projectKey=SampleProject_1.0  -Dsonar.scm.provider=git --info_**
 
-#### If Sonarqube Server Running Locally  
+*  To switch to branch 2.0 : **git checkout 2.0**
+   
+    * **_gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 -Dsonar.projectKey=SampleProject_2.0  -Dsonar.scm.provider=git --info_**
 
-* Run Gradle Command:        gradle clean build check test jacocoTestReport sonarqube --info
+*  To switch to branch 3.0 : **git checkout 3.0**
+   
+    * **_gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 -Dsonar.projectKey=SampleProject_3.0  -Dsonar.scm.provider=git --info_**
 
-#### If Sonarqube Server Running On remore (example: http://192.168.20.111:9000 )
-
-* Run Gradle Command  :
-gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_<branch> --info
-      
-Samples:
-* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_1.0 --info
-
-* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_2.0 --info
-
-* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_3.0 --info
-
-* gradle clean build check test sonarqube -Dsonar.host.url=http://192.168.20.111:9000 -Dsonar.projectKey=SampleProject_4.0 --info
-
-* Run Gradle Command:        gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 --info
+*  To switch to branch 4.0 : **git checkout 4.0**
+   
+    * **_gradle clean build check test sonarqube -Dsonar.host.url=http://localhost:9000 -Dsonar.projectKey=SampleProject_4.0  -Dsonar.scm.provider=git --info_**
